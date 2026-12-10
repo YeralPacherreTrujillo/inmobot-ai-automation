@@ -1,10 +1,6 @@
 
 # 🏠 InmoBot AI – Real Estate Automation
 
-![n8n](https://img.shields.io/badge/n8n-Automation-EA4B71)
-![Gemini](https://img.shields.io/badge/Gemini-Generative_AI-4285F4)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-Integration-34A853)
-![Gmail](https://img.shields.io/badge/Gmail-Notifications-EA4335)
 
 ## 📌 Descripción
 
