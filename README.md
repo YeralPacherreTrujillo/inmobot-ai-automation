@@ -29,16 +29,6 @@ La solución integra n8n, Google Gemini, Google Sheets y Gmail en un flujo autom
 | Docker | Entorno de ejecución local |
 | Git y GitHub | Control de versiones y documentación |
 
-## 🔄 Arquitectura del workflow
-
-```mermaid
-flowchart TD
-    A[Formulario inmobiliario] --> B[Basic LLM Chain]
-    C[Google Gemini] --> B
-    D[Structured Output Parser] --> B
-    B --> E[Google Sheets]
-    E --> F[Gmail]
-```
 
 ## 🚀 Funcionalidades
 
